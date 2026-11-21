@@ -16,16 +16,17 @@ function screen(id, label, alt, caption) {
 }
 
 const screens = [
-  screen("queue", "01 · Před hovorem", "Přehled kontaktů rozdělený na prošlé a dnešní termíny.", "Na jednom místě jsou dnešní hovory i ty, které už měly proběhnout."),
-  screen("detail", "02 · U kontaktu", "Detail Anny Novotné s posledním pokusem o spojení a poznámkou, že jí vyhovuje čas po 15. hodině.", "Poslední poznámka připomene, na čem se makléř s klientem domluvil."),
-  screen("outcome", "03 · Po hovoru", "Ve formuláři je vybraný výsledek Nedovoláno a pod ním termín dalšího hovoru.", "Makléř uloží výsledek a naplánuje další zavolání."),
+  screen("queue", "Přehled hovorů", "Přehled kontaktů rozdělený na prošlé a dnešní termíny.", "Na jednom místě jsou dnešní hovory i ty, které už měly proběhnout."),
+  screen("detail", "Detail kontaktu", "Detail Anny Novotné s posledním pokusem o spojení a poznámkou, že jí vyhovuje čas po 15. hodině.", "Poslední poznámka připomene, na čem se makléř s klientem domluvil."),
+  screen("outcome", "Výsledek a další krok", "Ve formuláři je vybraný výsledek Nedovoláno a pod ním termín dalšího hovoru.", "Makléř uloží výsledek a naplánuje další zavolání."),
 ];
 
 export default function DigitalCallCaseStudy() {
   return <CaseStudyBrief
     project="Digital Call"
-    eyebrow="Digital Call · UX/UI · 2026"
-    question="Komu dnes zavolat?"
+    eyebrow="Pracovní prototyp · 2026"
+    description="Pracovní prostor pro realitní makléře. Spojuje přehled plánovaných hovorů, historii kontaktu a domluvu dalšího kroku."
+    introHeadings={["Přehled podle termínu", "Návaznost mezi hovory"]}
     intro={intro}
     screens={{ light: screens, dark: screens }}
     demoUrl="https://digital-call-module.vercel.app/"

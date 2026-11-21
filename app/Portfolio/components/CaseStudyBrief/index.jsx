@@ -6,10 +6,6 @@ import usePortfolioTheme from "../../../usePortfolioTheme";
 import ProjectHeader from "../ProjectHeader";
 import styles from "./CaseStudyBrief.module.scss";
 
-function DemoArrow() {
-  return <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" /></svg>;
-}
-
 function Screenshot({ screen, priority, onOpen }) {
   const img = useRef(null);
   const { desktop, mobile, label, caption, alt, demo } = screen;
@@ -31,7 +27,7 @@ function Screenshot({ screen, priority, onOpen }) {
       </picture>
       <figcaption>
         <div>
-          <span><Text>{label}</Text></span>
+          <h2><Text>{label}</Text></h2>
           <p><Text>{caption}</Text></p>
           {demo && <Localized as="a" href={demo.href} target="_blank" rel="noreferrer"><Text>{demo.label}</Text></Localized>}
         </div>
@@ -120,7 +116,7 @@ function ReadingLine() {
   return <span ref={rail} className={styles.readingLine} aria-hidden="true" />;
 }
 
-export default function CaseStudyBrief({ project, eyebrow, question, intro, screens, demoUrl, sourceUrl, next }) {
+export default function CaseStudyBrief({ project, eyebrow, description, intro, introHeadings, screens, demoUrl, sourceUrl, next }) {
   const [theme, toggleTheme] = usePortfolioTheme();
   const [viewer, setViewer] = useState(null);
   const opener = useRef(null);
@@ -141,19 +137,37 @@ export default function CaseStudyBrief({ project, eyebrow, question, intro, scre
       <main id="case-content" className={styles.brief}>
         <ReadingLine />
         <header id="problem" className={styles.briefIntro}>
-          <span><Text>{eyebrow}</Text></span>
-          <h1 id="page-title"><Text>{question}</Text></h1>
-          {intro.map(paragraph => <p key={paragraph}><Text>{paragraph}</Text></p>)}
-          <Localized as="a" className={styles.primaryButton} href={demoUrl} target="_blank" rel="noreferrer">
-            <Text>Vyzkoušet demo</Text><DemoArrow />
-          </Localized>
+          <div>
+            <span className={styles.eyebrow}><Text>{eyebrow}</Text></span>
+            <h1 id="page-title">{project}</h1>
+            <p className={styles.role}><Text>Moje práce</Text><span>UX/UI · Front-end</span></p>
+          </div>
+          <div>
+            <p className={styles.description}><Text>{description}</Text></p>
+            <div className={styles.introActions}>
+              <Localized as="a" className={styles.primaryButton} href={demoUrl} target="_blank" rel="noreferrer">
+                <Text>Vyzkoušet demo</Text>
+              </Localized>
+              <a className={styles.sourceLink} href={sourceUrl} target="_blank" rel="noreferrer"><Text>Zdrojový kód</Text></a>
+            </div>
+          </div>
         </header>
+        <Screenshot screen={screens[theme][0]} priority onOpen={openViewer} />
+        <section className={styles.projectContext} aria-labelledby="approach-title">
+          <h2 id="approach-title" className={styles.eyebrow}><Text>O návrhu</Text></h2>
+          <div className={styles.contextColumns}>
+            {introHeadings.map((heading, index) => <section key={heading}>
+              <h3><Text>{heading}</Text></h3>
+              {intro.slice(index * 2, index * 2 + 2).map(paragraph => <p key={paragraph}><Text>{paragraph}</Text></p>)}
+            </section>)}
+          </div>
+        </section>
         <div className={styles.briefGallery}>
-          {screens[theme].map((screen, index) => <Screenshot key={screen.id} screen={screen} priority={index === 0} onOpen={openViewer} />)}
+          {screens[theme].slice(1).map(screen => <Screenshot key={screen.id} screen={screen} onOpen={openViewer} />)}
         </div>
         <footer id="next" className={styles.closingActions}>
           <Localized as="a" href={next.href}><Text>{next.label}</Text> →</Localized>
-          <a href={sourceUrl}><Text>Zdrojový kód ↗</Text></a>
+          <Localized as="a" href="/#work"><Text>Všechny projekty</Text></Localized>
         </footer>
       </main>
       {viewer && <ScreenshotViewer image={viewer} title={`Detail obrazovky ${project}`} onClose={closeViewer} />}

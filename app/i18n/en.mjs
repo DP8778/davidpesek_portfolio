@@ -1,5 +1,20 @@
 // English portfolio copy. Keys are the Czech source text, normalised to NFC and single spaces.
 const english = {
+  "Pracovní prototyp · 2026": "Working prototype · 2026",
+  "Vizualizace dat · 2026": "Data visualization · 2026",
+  "Pracovní prostor pro realitní makléře. Spojuje přehled plánovaných hovorů, historii kontaktu a domluvu dalšího kroku.": "A workspace for real estate agents. Scheduled calls, contact history and the next agreed step, all in one place.",
+  "Pohled na firmu za cenou akcie. Tržby, vývoj hospodaření a postavení na trhu v jednom přehledu s dohledatelnými zdroji.": "A look at the company behind the share price. Revenue, financial performance and market position in one view, with sources to explore.",
+  "O návrhu": "About the design",
+  "Zdrojový kód": "Source code",
+  "Přehled podle termínu": "Organized by due date",
+  "Návaznost mezi hovory": "Connecting one call to the next",
+  "Odkud přicházejí tržby": "Where revenue comes from",
+  "Co vlastně porovnáváme": "What we are comparing",
+  "Přehled hovorů": "Call overview",
+  "Zdroje tržeb AMD": "AMD revenue sources",
+  "AMD a konkurence": "AMD and its competitors",
+  "The Trade Desk": "The Trade Desk",
+
   "Digital Call je pracovní prototyp pro realitní makléře. Když makléř ráno otevře seznam kontaktů, potřebuje zjistit, komu co slíbil. U dvou jmen může být stav „Volat později“, jenže s jedním klientem se domluvil na dnešním dopoledni a druhý čeká hovor až příští týden. Samotný stav mu neřekne, které číslo vytočit jako první.": "Digital Call is a working prototype for real estate agents. When an agent opens their contact list in the morning, they need to remember what they promised each person. Two clients can both be marked “Call back later”, even though one expects a call this morning and the other next week. The status alone doesn’t tell the agent which number to dial first.",
   "Proto jsem jako první obrazovku navrhl přehled podle termínu. Nahoře jsou hovory, které už měly proběhnout, hned pod nimi ty naplánované na dnešek. U každého je vidět jméno, nemovitost a čas. Makléř si tak může vybrat další kontakt, aniž by musel pročítat historii všech lidí v seznamu.": "That’s why I designed the first screen around due dates. Overdue calls appear at the top, followed by calls planned for today. Each row shows a name, a property and a time. The agent can choose whom to call next without having to read through every contact’s history.",
   "Před telefonátem už makléř potřebuje něco jiného: připomenout si poslední domluvu. Třeba u Anny je vedle prošlého termínu poznámka, že jí vyhovuje volat po třetí odpoledne. Makléř tedy může hovor přesunout na odpoledne a mezitím zavolat někomu jinému. Přesun jsem oddělil od záznamu výsledku, aby v historii nepřibyl telefonát, který se ve skutečnosti nestal.": "Before picking up the phone, the agent needs something different: a reminder of the last conversation. Anna’s record, for instance, shows an overdue call alongside a note that she prefers calls after three. The agent can move her call to the afternoon and reach someone else in the meantime. I kept rescheduling separate from recording an outcome so that changing the time doesn’t log a call that never happened.",
