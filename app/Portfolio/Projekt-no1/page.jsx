@@ -1,13 +1,12 @@
 'use client'
 
 import ArchiveLanguageNav from "../../i18n/ArchiveLanguageNav";
-import React, { useEffect, useRef, useState } from 'react'
 import Heroimage from "../components/Heroimage"
 import Videodiv from '../components/Videodiv2'
 import Description from '../components/description'
 import Footer from '../components/Footer-project'
 import styles from './Projekt1.module.scss'
-import Lenis from 'lenis'
+import useArchiveScroll from "../useArchiveScroll";
 
 import Technicals from '../components/Technicals'
 import { filmData } from "./content.jsx";
@@ -16,39 +15,11 @@ import Link from 'next/link'
 import { Localized as I18nElement } from "../../i18n/Text";
 
 const Page = () => {
-  const [showArrow, setShowArrow] = useState(false);
-  const heroRef = useRef(null);
-
-  useEffect(() => {
-    const lenis = new Lenis({ smooth: true });
-    const raf = (time) => {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    };
-    requestAnimationFrame(raf);
-    return () => lenis.destroy();
-  }, []);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        setShowArrow(!entry.isIntersecting); // pokud Heroimage NENÍ vidět → zobrazit šipku
-      },
-      { threshold: 0.1 }
-    );
-
-    if (heroRef.current) {
-      observer.observe(heroRef.current);
-    }
-
-    return () => {
-      if (heroRef.current) observer.unobserve(heroRef.current);
-    };
-  }, []);
+  const { heroRef, showArrow } = useArchiveScroll();
 
   return (
-    <div className={styles.background}>
+    <main className={styles.background}>
+      <h1 className="sr-only">František Nevřala</h1>
       <ArchiveLanguageNav />
       <div ref={heroRef}>
         <Heroimage />
@@ -60,7 +31,7 @@ const Page = () => {
           transition: 'opacity 0.8s ease-in-out',
         }}
       >
-        <I18nElement as={Link} href="/Portfolio">
+        <I18nElement as={Link} href="/Portfolio" tabIndex={showArrow ? undefined : -1} aria-hidden={!showArrow} style={{ pointerEvents: showArrow ? undefined : "none" }}>
         <I18nElement as={Image}
           className={styles.image}
           src="/Arrow3.png"
@@ -99,7 +70,7 @@ const Page = () => {
 
       <Videodiv />
       <Footer />
-    </div>
+    </main>
   )
 };
 

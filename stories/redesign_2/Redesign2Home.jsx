@@ -815,8 +815,14 @@ export default function Redesign2Home({
     };
   }, [only]);
 
+  const header = <RedesignHeader theme={theme} onToggle={toggleTheme} compactOnScroll={isAboutMeChVersion} />;
+  const hero = heroVariant === "minimal-grid" ? <RedesignHeroMinimal /> : heroVariant === "elevated-grid" ? <RedesignHeroElevatedGrid projectCarousel={isAboutMeVersion} edgeLabels={isAboutMeChVersion} theme={theme} galleryVariant={galleryVariant} heroGlass={heroGlass} heroCopyVariant={heroCopyVariant} /> : <RedesignHero viewportText={heroVariant === "viewport"} />;
   const sections = {
-    hero: <><RedesignHeader theme={theme} onToggle={toggleTheme} compactOnScroll={isAboutMeChVersion} />{heroVariant === "minimal-grid" ? <RedesignHeroMinimal /> : heroVariant === "elevated-grid" ? <RedesignHeroElevatedGrid projectCarousel={isAboutMeVersion} edgeLabels={isAboutMeChVersion} theme={theme} galleryVariant={galleryVariant} heroGlass={heroGlass} heroCopyVariant={heroCopyVariant} /> : <RedesignHero viewportText={heroVariant === "viewport"} />}</>,
+    header,
+    heroPanel: hero,
+    aboutMe: <RedesignAboutMeText />,
+    archiveTeasers: <ArchiveTeasers standalone />,
+    hero: <>{header}{hero}</>,
     work: <RedesignWork />,
     selectedWork: <SelectedWork theme={theme} />,
     stickyPortfolio: <RedesignStickyPortfolio currentProjects={projectSectionVariant === "sticky"} hasToolsSection={projectSectionVariant === "sticky"} />,
@@ -835,9 +841,9 @@ export default function Redesign2Home({
     >
       <I18nText>{only === "all" ? (
         <>
-          <RedesignHeader theme={theme} onToggle={toggleTheme} compactOnScroll={isAboutMeChVersion} />
+          {header}
           <main>
-            {heroVariant === "minimal-grid" ? <RedesignHeroMinimal /> : heroVariant === "elevated-grid" ? <RedesignHeroElevatedGrid projectCarousel={isAboutMeVersion} edgeLabels={isAboutMeChVersion} theme={theme} galleryVariant={galleryVariant} heroGlass={heroGlass} heroCopyVariant={heroCopyVariant} /> : <RedesignHero viewportText={heroVariant === "viewport"} />}
+            {hero}
             {isAboutMeChVersion ? (
               <>
                 {projectSectionVariant === "sticky" ? <><RedesignStickyPortfolio hasToolsSection currentProjects /><ArchiveTeasers standalone /></> : <SelectedWork theme={theme} />}

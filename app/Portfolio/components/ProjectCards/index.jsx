@@ -82,11 +82,11 @@ export function HeroProjectGallery({ theme, variant = "default" }) {
     <Localized as="div" className={styles.galleryProgress} aria-label={interactive ? "Přepnout ukázku projektu" : undefined} aria-hidden={interactive ? undefined : "true"}>
       {selectedProjects.map((entry, index) => {
         const Segment = interactive ? "button" : "span";
-        return <Segment
+        return <Localized as={Segment}
         className={index < activeIndex ? styles.galleryProgressComplete : index === activeIndex ? styles.galleryProgressActive : ""}
         key={entry.id}
         {...(interactive ? { type: "button", "aria-label": `Zobrazit projekt ${entry.title}`, "aria-pressed": index === activeIndex, onClick: () => selectProject(index) } : {})}
-      >{index === activeIndex ? <i key={`${entry.id}-${cycle}`} onAnimationEnd={showNextProject} /> : index < activeIndex ? <i /> : null}</Segment>;
+      >{index === activeIndex ? <i key={`${entry.id}-${cycle}`} onAnimationEnd={showNextProject} /> : index < activeIndex ? <i /> : null}</Localized>;
       })}
     </Localized>
     <Localized as="a" className={styles.heroProjectLink} href={project.href} aria-label={`Otevřít projekt ${project.title}`} key={interactive ? project.id : undefined}>

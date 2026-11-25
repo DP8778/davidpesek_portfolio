@@ -1,5 +1,7 @@
 // English portfolio copy. Keys are the Czech source text, normalised to NFC and single spaces.
 const english = {
+  "Pokračovat na další část projektu": "Continue to the next part of the project",
+  "Načítání stránky": "Loading page",
   "Pracovní prototyp · 2026": "Working prototype · 2026",
   "Vizualizace dat · 2026": "Data visualization · 2026",
   "Pracovní prostor pro realitní makléře. Spojuje přehled plánovaných hovorů, historii kontaktu a domluvu dalšího kroku.": "A workspace for real estate agents. Scheduled calls, contact history and the next agreed step, all in one place.",

@@ -35,7 +35,7 @@ export const selectedProjects = [
   {
     ...keraNaturProject,
     id: "kera-natur",
-    galleryTitle: "KeraNatur web / e-shop",
+    galleryTitle: "Kera Natur",
     kind: "Komerční web",
   },
 ];

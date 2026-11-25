@@ -35,7 +35,7 @@ export default function DynamicTechnicals({ Barvy, Tech1, Tech2, Tech3, Tech4, F
                     </div>
                 </div>
                 <div className={styles.text}>
-                    <h1 className='text-[24px] md:text-xl  font-bold pt-[8%]'><I18nText>Použité barvy:</I18nText></h1>
+                    <h2 className='text-[24px] md:text-xl  font-bold pt-[8%]'><I18nText>Použité barvy:</I18nText></h2>
                     <div className={styles.colors}>
                         <div className={styles.col}>
                             <p className={styles.sub}><I18nText>- #1A1A1A</I18nText></p>

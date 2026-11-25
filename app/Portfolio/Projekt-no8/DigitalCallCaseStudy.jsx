@@ -1,3 +1,4 @@
+import { digitalCallProject } from "../digitalCallProject";
 import CaseStudyBrief from "../components/CaseStudyBrief";
 
 const intro = [
@@ -29,7 +30,7 @@ export default function DigitalCallCaseStudy() {
     introHeadings={["Přehled podle termínu", "Návaznost mezi hovory"]}
     intro={intro}
     screens={{ light: screens, dark: screens }}
-    demoUrl="https://digital-call-module.vercel.app/"
+    demoUrl={digitalCallProject.demoUrl}
     sourceUrl="https://github.com/DP8778/digital_call_module"
     next={{ href: "/Portfolio/Lens", label: "Pokračovat na Lens" }}
   />;

@@ -16,6 +16,7 @@ export function translateText(value, language) {
   let translated = Object.hasOwn(english, key) ? english[key] : undefined;
   if (translated === undefined) {
     const patterns = [
+      [/^Zobrazit snímek (\d+)$/u, (n) => `Show image ${n}`],
       [/^Zvětšit: (.+)$/u, (text) => `Enlarge: ${translateText(text, language)}`],
       [/^Původní symbol Typeface (\d+)$/u, (number) => `Original Typeface symbol ${number}`],
       [/^(?:Ukázka|Náhled) projektu (.+)$/u, (name) => `Preview of ${translateText(name, language)}`],

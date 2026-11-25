@@ -43,3 +43,7 @@ zůstávají náhledy statické.
 Stupnice H1–H6 je v [app/globals.css](app/globals.css) a varianty Display a Compact
 v [app/portfolio-type.scss](app/portfolio-type.scss). Srovnání je ve Storybooku
 (\`npm run storybook\` → Portfolio → Typography).
+
+## Finální portfolio ve Storybooku
+
+Spusť `npm run storybook` a otevři [Redesign finál → Stránky → Úvod · Prism Corners](http://localhost:6006/?path=/story/redesign-final-pages--home). [Přehled sekce a postup kontroly](./stories/redesign_final/README.md).

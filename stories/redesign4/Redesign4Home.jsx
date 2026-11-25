@@ -5,6 +5,8 @@ export default function Redesign4Home(props) {
   return (
     <div data-portfolio-type="geist" style={{ display: "contents" }}>
       <Redesign2Home
+        heroVariant="elevated-grid"
+        contentVariant="sticky-portfolio-aboutme-ch"
         {...props}
         heroGlass="prism"
         heroCopyVariant="structured"

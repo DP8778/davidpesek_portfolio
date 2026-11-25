@@ -6,6 +6,7 @@ export const digitalCallProject = {
   evidence: [],
   image: "/digital-call/handoff-queue-desktop.png",
   mobileImage: "/digital-call/handoff-queue-mobile.png",
+  demoUrl: "https://digital-call-module.vercel.app/",
   href: "/Portfolio/Projekt-no8",
   year: "2026",
 };
