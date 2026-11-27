@@ -4527,15 +4527,6 @@
 .aboutMeVersion.aboutMeChVersion .contactBody h2 { @include type.heading(2); }
 
 .selectedWorkHeader h2 { max-width: 10ch; margin: 0; }
-.selectedWorkIntro {
-  @include type.body(lead);
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  max-width: 46ch;
-  margin: clamp(20px, 2.5vw, 36px) 0 0;
-  color: var(--text-soft);
-  text-wrap: pretty;
-}
 .selectedWorkHeader a {
   @include type.body(control);
   display: inline-flex;
@@ -4739,6 +4730,5 @@
   .selectedWork { width: calc(100% - 32px); scroll-margin-top: 82px; }
   .selectedWorkHeader { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .selectedWorkHeader h2 { max-width: none; }
-  .selectedWorkIntro { grid-column: auto; grid-row: auto; max-width: 44ch; margin: 0; }
   .archiveGroupHeading { align-items: flex-start; flex-direction: column; gap: 6px; }
 }

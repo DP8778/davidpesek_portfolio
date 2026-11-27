@@ -586,7 +586,6 @@ function SelectedWork({ theme }) {
     <section className={styles.selectedWork} id="work" aria-labelledby="selected-projects-title">
       <div className={styles.selectedWorkHeader}>
         <h2 id="selected-projects-title"><I18nText>Vybrané projekty</I18nText></h2>
-        <p className={styles.selectedWorkIntro}><I18nText>Začínám konkrétní situací: co má člověk pochopit nebo udělat dál? Strukturu, text a chování pak zkouším ve funkční podobě.</I18nText></p>
         <I18nElement as="a" href="/Portfolio"><I18nText>Archiv projektů</I18nText><ArrowIcon diagonal /></I18nElement>
       </div>
       <ProjectGrid theme={theme} />
