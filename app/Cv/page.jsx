@@ -16,7 +16,7 @@ const fadeUp = {
 
 export default function CV() {
   return (
-    <motion.section
+    <motion.main
       className={styles.cv}
       initial="hidden"
       animate="visible"
@@ -99,7 +99,7 @@ export default function CV() {
           <li><I18nText>Řidičský průkaz skupiny B</I18nText></li>
         </motion.ul>
       </Section>
-    </motion.section>
+    </motion.main>
   );
 }
 

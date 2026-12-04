@@ -8,11 +8,14 @@
     "start": "node scripts/serve-export.cjs",
     "lint": "next lint",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "check:portfolio": "node scripts/check-redesign-final.mjs",
+    "capture:lens-preview": "node scripts/capture-rohlik-preview.cjs"
   },
   "dependencies": {
     "firebase": "^11.2.0",
     "framer-motion": "^11.9.0",
+    "geist": "^1.9.2",
     "gsap": "^3.12.5",
     "lenis": "^1.3.3",
     "next": "^14.2.13",

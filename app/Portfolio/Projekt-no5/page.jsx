@@ -1,13 +1,12 @@
 'use client'
 
 import ArchiveLanguageNav from "../../i18n/ArchiveLanguageNav";
-import React, { useEffect, useRef, useState } from 'react'
 import Heroimage from "../components/HeroimageF"
 import TechnicalsF from "../components/TechnicalsF"
 
 import Footer from '../components/Footer-project'
 import styles from './Projekt3.module.scss'
-import Lenis from 'lenis'
+import useArchiveScroll from "../useArchiveScroll";
 
 import { filmData } from "./content5.jsx";
 import Image from 'next/image'
@@ -15,44 +14,16 @@ import Link from 'next/link'
 import { Localized as I18nElement } from "../../i18n/Text";
 
 const Page = () => {
-  const [showArrow, setShowArrow] = useState(false);
-  const heroRef = useRef(null);
-
-  useEffect(() => {
-    const lenis = new Lenis({ smooth: true });
-    const raf = (time) => {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    };
-    requestAnimationFrame(raf);
-    return () => lenis.destroy();
-  }, []);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        setShowArrow(!entry.isIntersecting); // pokud Heroimage NENÍ vidět → zobrazit šipku
-      },
-      { threshold: 0.1 }
-    );
-
-    if (heroRef.current) {
-      observer.observe(heroRef.current);
-    }
-
-    return () => {
-      if (heroRef.current) observer.unobserve(heroRef.current);
-    };
-  }, []);
+  const { heroRef, showArrow } = useArchiveScroll();
 
   return (
-    <div className={styles.background}>
+    <main className={styles.background}>
+      <h1 className="sr-only">Teach4Future</h1>
       <ArchiveLanguageNav />
       <div ref={heroRef}>
         <Heroimage />
       </div>
-      <div>
+      <div id="project-details">
         <TechnicalsF
           Tech1={filmData.Tech1}
           Tech2={filmData.Tech2}
@@ -70,7 +41,7 @@ const Page = () => {
           transition: 'opacity 0.8s ease-in-out',
         }}
       >
-        <I18nElement as={Link} href="/Portfolio">
+        <I18nElement as={Link} href="/Portfolio" tabIndex={showArrow ? undefined : -1} aria-hidden={!showArrow} style={{ pointerEvents: showArrow ? undefined : "none" }}>
         <I18nElement as={Image}
           className={styles.image}
           src="/ArrowDB.svg"
@@ -82,7 +53,7 @@ const Page = () => {
       </div>
       
       <Footer />
-    </div>
+    </main>
   )
 };
 

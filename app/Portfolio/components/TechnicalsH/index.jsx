@@ -28,7 +28,7 @@ export default function DynamicTechnicals({ Barvy, Tech1, Tech2, Tech3, Tech4, F
                     </div>
                 </div>
                 <div className={styles.text}>
-                    <h1 className='text-[24px] md:text-xl  font-bold pt-[8%]'><I18nText>Použité barvy:</I18nText></h1>
+                    <h2 className='text-[24px] md:text-xl  font-bold pt-[8%]'><I18nText>Použité barvy:</I18nText></h2>
                     <div className={styles.colors}>
                         <div className={styles.col}>
                             <p className={styles.sub}><I18nText>- #1A1A1A</I18nText></p>
@@ -65,7 +65,7 @@ export default function DynamicTechnicals({ Barvy, Tech1, Tech2, Tech3, Tech4, F
                 
                 <div className={styles.col2}>
                     <h2 className='text-[24px] md:text-xl  font-bold'><I18nText>Odkaz:</I18nText></h2>
-                    <I18nElement as="a" href='https://zamecnictvidalesicky.cz/'>
+                    <I18nElement as="a" href={Link}>
                     <div className={styles.text}><I18nText>{Link}</I18nText></div>
                     </I18nElement>
                 </div>
