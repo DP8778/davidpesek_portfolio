@@ -19,9 +19,8 @@ export const selectedProjects = [
     galleryTitle: "Lens case study",
     kind: "Produktová studie",
     preview: {
-      dark: "/lens/2026-10/overview-dark.webp",
-      next: "/lens/2026-10/revenue-light.webp",
-      nextDark: "/lens/2026-10/revenue-dark.webp",
+      video: "/lens/rohlik-scroll.mp4",
+      poster: "/lens/rohlik-poster.png",
     },
   },
   {

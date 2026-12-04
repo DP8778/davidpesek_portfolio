@@ -21,6 +21,7 @@ function Preview({ project, theme, priority = false }) {
         {/* These images are decorative; the project name and description are below. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={image} alt="" loading={priority ? "eager" : "lazy"} decoding="async" />
+        {preview?.video && <video className={styles.previewVideo} src={preview.video} poster={preview.poster} autoPlay muted loop playsInline preload="metadata" onError={event => { event.currentTarget.hidden = true; }} />}
         {nextImage && <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={nextImage} alt="" loading="lazy" decoding="async" />

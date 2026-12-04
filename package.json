@@ -9,7 +9,8 @@
     "lint": "next lint",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "check:portfolio": "node scripts/check-redesign-final.mjs"
+    "check:portfolio": "node scripts/check-redesign-final.mjs",
+    "capture:lens-preview": "node scripts/capture-rohlik-preview.cjs"
   },
   "dependencies": {
     "firebase": "^11.2.0",
