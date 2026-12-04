@@ -10,6 +10,18 @@ function Arrow() {
   return <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" /></svg>;
 }
 
+function playPreview(event) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  event.currentTarget.querySelector("video")?.play().catch(() => {});
+}
+
+function stopPreview(event) {
+  const video = event.currentTarget.querySelector("video");
+  if (!video) return;
+  video.pause();
+  if (video.readyState) video.currentTime = 0;
+}
+
 function Preview({ project, theme, priority = false }) {
   const { preview } = project;
   const image = (theme === "dark" && preview?.dark) || project.image;
@@ -21,7 +33,7 @@ function Preview({ project, theme, priority = false }) {
         {/* These images are decorative; the project name and description are below. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={image} alt="" loading={priority ? "eager" : "lazy"} decoding="async" />
-        {preview?.video && <video className={styles.previewVideo} src={preview.video} poster={preview.poster} autoPlay muted loop playsInline preload="metadata" onError={event => { event.currentTarget.hidden = true; }} />}
+        {preview?.video && <video className={styles.previewVideo} src={preview.video} poster={preview.poster} muted loop playsInline preload="metadata" onError={event => { event.currentTarget.hidden = true; }} />}
         {nextImage && <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={nextImage} alt="" loading="lazy" decoding="async" />
@@ -34,7 +46,7 @@ export function ProjectGrid({ theme, headingLevel = 3 }) {
   const Heading = `h${headingLevel}`;
   return <div className={styles.grid}>
     {selectedProjects.map((project) => <article className={styles.card} key={project.id} id={project.id === "typeface" ? "typeface" : undefined} data-project-card={project.id}>
-      <Localized as="a" href={project.href} className={styles.cardLink}>
+      <Localized as="a" href={project.href} className={styles.cardLink} onMouseEnter={playPreview} onMouseLeave={stopPreview}>
         <Preview project={project} theme={theme} />
         <div className={styles.cardText}>
           <p className={styles.meta}><Text>{project.kind}</Text> <span aria-hidden="true">·</span> <time dateTime={project.year}>{project.year}</time></p>
@@ -90,7 +102,7 @@ export function HeroProjectGallery({ theme, variant = "default" }) {
       >{index === activeIndex ? <i key={`${entry.id}-${cycle}`} onAnimationEnd={showNextProject} /> : index < activeIndex ? <i /> : null}</Localized>;
       })}
     </Localized>
-    <Localized as="a" className={styles.heroProjectLink} href={project.href} aria-label={`Otevřít projekt ${project.title}`} key={interactive ? project.id : undefined}>
+    <Localized as="a" className={styles.heroProjectLink} href={project.href} aria-label={`Otevřít projekt ${project.title}`} key={interactive ? project.id : undefined} onMouseEnter={playPreview} onMouseLeave={stopPreview}>
       <Preview project={project} theme={theme} priority key={project.id} />
       <span className={styles.galleryCaption} aria-live="polite"><span><Text>{project.galleryTitle || project.title}</Text></span><Arrow /></span>
     </Localized>
