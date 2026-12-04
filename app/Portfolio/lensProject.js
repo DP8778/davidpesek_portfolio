@@ -4,8 +4,8 @@ export const lensProject = {
   question: "Od výkazů k pochopení firmy",
   description: "Interaktivní čtení hospodaření Rohlíku a Avastu: tok tržeb, náklady, dluh, vlastnictví a dohledatelné výkazy.",
   evidence: ["Hospodaření", "Tržby", "Konkurence"],
-  image: "/lens/2026-10/overview-light.webp",
-  mobileImage: "/lens/2026-10/mobile-light.webp",
+  image: "/lens/rohlik-poster.webp",
+  mobileImage: "/lens/rohlik-poster.webp",
   href: "/Portfolio/Lens",
   year: "2026",
 };

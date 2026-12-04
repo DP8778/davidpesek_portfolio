@@ -20,7 +20,7 @@ export const selectedProjects = [
     kind: "Produktová studie",
     preview: {
       video: "/lens/rohlik-scroll.mp4",
-      poster: "/lens/rohlik-poster.png",
+      poster: "/lens/rohlik-poster.webp",
     },
   },
   {
