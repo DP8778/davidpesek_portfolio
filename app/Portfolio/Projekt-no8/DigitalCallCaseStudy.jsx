@@ -2,10 +2,10 @@ import { digitalCallProject } from "../digitalCallProject";
 import CaseStudyBrief from "../components/CaseStudyBrief";
 
 const intro = [
-  "Digital Call je pracovní prototyp pro realitní makléře. Když makléř ráno otevře seznam kontaktů, potřebuje zjistit, komu co slíbil. U dvou jmen může být stav „Volat později“, jenže s jedním klientem se domluvil na dnešním dopoledni a druhý čeká hovor až příští týden. Samotný stav mu neřekne, které číslo vytočit jako první.",
-  "Proto jsem jako první obrazovku navrhl přehled podle termínu. Nahoře jsou hovory, které už měly proběhnout, hned pod nimi ty naplánované na dnešek. U každého je vidět jméno, nemovitost a čas. Makléř si tak může vybrat další kontakt, aniž by musel pročítat historii všech lidí v seznamu.",
-  "Před telefonátem už makléř potřebuje něco jiného: připomenout si poslední domluvu. Třeba u Anny je vedle prošlého termínu poznámka, že jí vyhovuje volat po třetí odpoledne. Makléř tedy může hovor přesunout na odpoledne a mezitím zavolat někomu jinému. Přesun jsem oddělil od záznamu výsledku, aby v historii nepřibyl telefonát, který se ve skutečnosti nestal.",
-  "Po hovoru si makléř zapíše, jak dopadl. Když se Anně nedovolá, uloží se i tento pokus a makléř může rovnou vybrat nový termín. Při příštím telefonátu pak uvidí, kdy jí volal naposledy a proč se jí ozývá znovu. V demu se dá celý postup projít s jedním ukázkovým kontaktem a sledovat, kam se v přehledu přesune.",
+  "Stav „Volat později“ neříká, kdy má makléř zavolat. Proto první obrazovka řadí kontakty podle termínu: zmeškané, dnešní a další naplánované hovory.",
+  "U každého kontaktu je vidět čas a nemovitost. Detail připomene poslední domluvu i předchozí pokusy o spojení.",
+  "Po hovoru makléř uloží výsledek a naplánuje další krok. Přesun termínu sám o sobě nevytváří záznam uskutečněného hovoru.",
+  "V demu lze projít celý postup na ukázkových kontaktech. Rozdělaná práce zůstává uložená i po obnovení stránky.",
 ];
 
 function screen(id, label, alt, caption) {

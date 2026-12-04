@@ -153,7 +153,7 @@ export default function CaseStudyBrief({ project, eyebrow, description, intro, i
           </div>
         </header>
         {lead}
-        <Screenshot screen={screens[theme][0]} priority onOpen={openViewer} />
+        {screens[theme][0] && <Screenshot screen={screens[theme][0]} priority onOpen={openViewer} />}
         <section className={styles.projectContext} aria-labelledby="approach-title">
           <h2 id="approach-title" className={styles.eyebrow}><Text>O návrhu</Text></h2>
           <div className={styles.contextColumns}>
@@ -163,9 +163,9 @@ export default function CaseStudyBrief({ project, eyebrow, description, intro, i
             </section>)}
           </div>
         </section>
-        <div className={styles.briefGallery}>
+        {screens[theme].length > 1 && <div className={styles.briefGallery}>
           {screens[theme].slice(1).map(screen => <Screenshot key={screen.id} screen={screen} onOpen={openViewer} />)}
-        </div>
+        </div>}
         <footer id="next" className={styles.closingActions}>
           <Localized as="a" href={next.href}><Text>{next.label}</Text> →</Localized>
           <Localized as="a" href="/#work"><Text>Všechny projekty</Text></Localized>
