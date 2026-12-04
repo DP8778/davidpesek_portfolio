@@ -116,7 +116,7 @@ function ReadingLine() {
   return <span ref={rail} className={styles.readingLine} aria-hidden="true" />;
 }
 
-export default function CaseStudyBrief({ project, eyebrow, description, intro, introHeadings, screens, demoUrl, sourceUrl, next }) {
+export default function CaseStudyBrief({ project, eyebrow, description, intro, introHeadings, screens, demoUrl, sourceUrl, next, lead }) {
   const [theme, toggleTheme] = usePortfolioTheme();
   const [viewer, setViewer] = useState(null);
   const opener = useRef(null);
@@ -152,6 +152,7 @@ export default function CaseStudyBrief({ project, eyebrow, description, intro, i
             </div>
           </div>
         </header>
+        {lead}
         <Screenshot screen={screens[theme][0]} priority onOpen={openViewer} />
         <section className={styles.projectContext} aria-labelledby="approach-title">
           <h2 id="approach-title" className={styles.eyebrow}><Text>O návrhu</Text></h2>
