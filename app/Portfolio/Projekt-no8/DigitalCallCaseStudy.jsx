@@ -2,10 +2,10 @@ import { digitalCallProject } from "../digitalCallProject";
 import CaseStudyBrief from "../components/CaseStudyBrief";
 
 const intro = [
-  "Stav „Volat později“ neříká, kdy má makléř zavolat. Proto první obrazovka řadí kontakty podle termínu: zmeškané, dnešní a další naplánované hovory.",
-  "U každého kontaktu je vidět čas a nemovitost. Detail připomene poslední domluvu i předchozí pokusy o spojení.",
-  "Po hovoru makléř uloží výsledek a naplánuje další krok. Přesun termínu sám o sobě nevytváří záznam uskutečněného hovoru.",
-  "V demu lze projít celý postup na ukázkových kontaktech. Rozdělaná práce zůstává uložená i po obnovení stránky.",
+  "Fronta řadí práci podle termínu, protože procesní stav sám neříká, komu se ozvat právě teď.",
+  "Detail spojuje důvod kontaktu, poslední dohodu a telefon. Historie zůstává dostupná, aniž by zakrývala další krok.",
+  "Výsledek hovoru a další aktivita jsou dvě rozhodnutí v jednom pracovním toku. Pouhé otevření detailu ani změna termínu nevytváří pokus.",
+  "Jde o demo se syntetickými kontakty, bez skutečného volání. Rozpracovanou poznámku lze po přerušení obnovit; přínos navrženého toku zatím není ověřen s makléři.",
 ];
 
 function screen(id, label, alt, caption) {
@@ -26,8 +26,8 @@ export default function DigitalCallCaseStudy() {
   return <CaseStudyBrief
     project="Digital Call"
     eyebrow="Pracovní prototyp · 2026"
-    description="Pracovní prostor pro realitní makléře. Spojuje přehled plánovaných hovorů, historii kontaktu a domluvu dalšího kroku."
-    introHeadings={["Přehled podle termínu", "Návaznost mezi hovory"]}
+    description="Komu se věnovat, co vědět před hovorem a jak navázat. Pracovní prototyp organizuje informace podle rozhodnutí makléře."
+    introHeadings={["Priorita a kontext", "Výsledek a pokračování"]}
     intro={intro}
     screens={{ light: screens, dark: screens }}
     demoUrl={digitalCallProject.demoUrl}
