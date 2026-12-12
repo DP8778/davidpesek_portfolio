@@ -4532,8 +4532,8 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  justify-self: start;
-  grid-column: 1;
+  justify-self: end;
+  grid-column: 2;
   align-self: end;
   padding-block: 8px;
   color: var(--text-soft);
@@ -4730,5 +4730,6 @@
   .selectedWork { width: calc(100% - 32px); scroll-margin-top: 82px; }
   .selectedWorkHeader { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .selectedWorkHeader h2 { max-width: none; }
+  .selectedWorkHeader a { grid-column: 1; justify-self: start; }
   .archiveGroupHeading { align-items: flex-start; flex-direction: column; gap: 6px; }
 }
