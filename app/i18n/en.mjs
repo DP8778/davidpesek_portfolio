@@ -660,7 +660,23 @@ const english = {
   "Přepnout na světlý režim": "Switch to light mode",
   "Konkurence": "Competition",
   "2023 – dosud": "2023 – present",
-  "2018 – dosud": "2018 – present"
+  "2018 – dosud": "2018 – present",
+  "Lens je aplikace pro procházení finančních dat firem. Spojuje tržby, náklady, dluh a vlastnictví v jednom rozhraní, ve kterém se dá přejít od celkového pohledu až ke konkrétnímu číslu.": "Lens is an app for exploring company financial data. It brings revenue, costs, debt and ownership into one interface, from an overview down to an individual figure.",
+  "Navrhl jsem rozhraní a vytvořil funkční front-end v Next.js. Soustředil jsem se na čitelné grafy a návaznost informací, aby uživatel u jednotlivých údajů našel potřebný kontext i jejich zdroj.": "I designed the interface and built a working front end in Next.js. I focused on readable charts and connected information, keeping context and sources close to each figure.",
+  "Ukázky projektu": "Project screenshots",
+  "Přehled firmy a tok tržeb.": "Company overview and revenue flow.",
+  "Vývoj tržeb a země.": "Revenue growth and countries.",
+  "Aktiva a financování.": "Assets and financing.",
+  "Vývoj finančního dluhu.": "Financial debt over time.",
+  "Lens: tmavý souhrn hospodaření Rohlíku a graf toku tržeb": "Lens: Rohlik financial summary and revenue flow chart",
+  "Lens: vývoj tržeb a jejich rozdělení podle zemí": "Lens: revenue growth and breakdown by country",
+  "Lens: aktiva, závazky a vlastní kapitál": "Lens: assets, liabilities and equity",
+  "Lens: porovnání půjček a leasingů v jednotlivých letech": "Lens: loans and leases by year",
+  "Návrh a vývoj Lens: finanční data firem, tok tržeb, rozvaha a dluh v přehledném rozhraní. Ukázky projektu a funkční demo.": "Lens design and development: company financial data, revenue flow, balance sheet and debt in a clear interface. Project screenshots and a working demo.",
+  "Zvětšit: Přehled firmy a tok tržeb.": "Enlarge: Company overview and revenue flow.",
+  "Zvětšit: Vývoj tržeb a země.": "Enlarge: Revenue growth and countries.",
+  "Zvětšit: Aktiva a financování.": "Enlarge: Assets and financing.",
+  "Zvětšit: Vývoj finančního dluhu.": "Enlarge: Financial debt over time."
 };
 
 export default english;
