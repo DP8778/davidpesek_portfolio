@@ -4584,7 +4584,7 @@
 
 .archiveTeasers {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(20px, 2vw, 30px);
 }
 
@@ -4633,6 +4633,10 @@
 
 @media (max-width: 900px) {
   .archiveTeasers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .archiveTeasers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .aboutMeVersion.aboutMeChVersion .aboutTechnologyGroup h3 {

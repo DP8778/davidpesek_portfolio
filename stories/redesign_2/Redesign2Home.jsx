@@ -556,6 +556,7 @@ function ArchiveTeasers({ standalone = false }) {
     { title: "IntertazPlus", image: "/galery/port-1.png", href: "/Portfolio/Projekt-no6" },
     { title: "Malířství Růžička", image: "/galery/malir1.png", href: "/Portfolio/Projekt-no2" },
     { title: "Zámečnictví Dalešický", image: "/galery/zamek1.png", href: "/Portfolio/Projekt-no3" },
+    { title: "František Nevřala", image: "/fan-pic2.png", href: "/Portfolio/Projekt-no1" },
   ];
 
   const content = (
