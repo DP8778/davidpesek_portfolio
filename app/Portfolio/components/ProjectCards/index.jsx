@@ -33,7 +33,7 @@ function Preview({ project, theme, priority = false }) {
         {/* These images are decorative; the project name and description are below. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={image} alt="" loading={priority ? "eager" : "lazy"} decoding="async" />
-        {preview?.video && <video className={styles.previewVideo} src={preview.video} poster={preview.poster} muted loop playsInline preload="metadata" onError={event => { event.currentTarget.hidden = true; }} />}
+        {preview?.video && <video className={styles.previewVideo} src={preview.video} poster={preview.poster} muted loop playsInline preload="auto" onError={event => { event.currentTarget.hidden = true; }} />}
         {nextImage && <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={nextImage} alt="" loading="lazy" decoding="async" />
@@ -46,7 +46,7 @@ export function ProjectGrid({ theme, headingLevel = 3 }) {
   const Heading = `h${headingLevel}`;
   return <div className={styles.grid}>
     {selectedProjects.map((project) => <article className={styles.card} key={project.id} id={project.id === "typeface" ? "typeface" : undefined} data-project-card={project.id}>
-      <Localized as="a" href={project.href} className={styles.cardLink} onMouseEnter={playPreview} onMouseLeave={stopPreview}>
+      <Localized as="a" href={project.href} className={styles.cardLink} onMouseEnter={playPreview} onMouseLeave={stopPreview} onFocus={playPreview} onBlur={stopPreview}>
         <Preview project={project} theme={theme} />
         <div className={styles.cardText}>
           <p className={styles.meta}><Text>{project.kind}</Text> <span aria-hidden="true">·</span> <time dateTime={project.year}>{project.year}</time></p>
@@ -102,7 +102,7 @@ export function HeroProjectGallery({ theme, variant = "default" }) {
       >{index === activeIndex ? <i key={`${entry.id}-${cycle}`} onAnimationEnd={showNextProject} /> : index < activeIndex ? <i /> : null}</Localized>;
       })}
     </Localized>
-    <Localized as="a" className={styles.heroProjectLink} href={project.href} aria-label={`Otevřít projekt ${project.title}`} key={interactive ? project.id : undefined} onMouseEnter={playPreview} onMouseLeave={stopPreview}>
+    <Localized as="a" className={styles.heroProjectLink} href={project.href} aria-label={`Otevřít projekt ${project.title}`} key={interactive ? project.id : undefined} onMouseEnter={playPreview} onMouseLeave={stopPreview} onFocus={playPreview} onBlur={stopPreview}>
       <Preview project={project} theme={theme} priority key={project.id} />
       <span className={styles.galleryCaption} aria-live="polite"><span><Text>{project.galleryTitle || project.title}</Text></span><Arrow /></span>
     </Localized>

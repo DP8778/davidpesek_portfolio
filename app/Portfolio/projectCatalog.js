@@ -18,7 +18,7 @@ export const selectedProjects = [
     galleryTitle: "Lens case study",
     kind: "Produktová studie",
     preview: {
-      video: "/lens/rohlik-scroll.mp4",
+      video: "/lens/rohlik-scroll.mp4?v=20261220-60fps",
       poster: "/lens/rohlik-poster.webp",
     },
   },
