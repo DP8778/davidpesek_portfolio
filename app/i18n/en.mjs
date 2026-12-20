@@ -697,7 +697,26 @@ const english = {
   "Digital Call: nové kontakty s vyhledáváním a filtry nemovitostí": "Digital Call: new contacts with search and property filters",
   "Zvětšit: Proces a rozpracované kontakty.": "Enlarge: Workflow and contacts in progress.",
   "Zvětšit: Zásobník nových kontaktů.": "Enlarge: New contact inbox.",
-  "Web vzdělávacího projektu. Programy pro školy, digitální dovednosti a udržitelnost s přehlednou cestou k nabídce a kontaktu.": "A website for an education project. School programmes, digital skills and sustainability, with a clear path to its services and contact details."
+  "Web vzdělávacího projektu. Programy pro školy, digitální dovednosti a udržitelnost s přehlednou cestou k nabídce a kontaktu.": "A website for an education project. School programmes, digital skills and sustainability, with a clear path to its services and contact details.",
+  "Teach4Future je web vzdělávacího projektu, který propojuje digitální dovednosti, inovace a udržitelnost. Představuje programy pro školy i další organizace a pomáhá návštěvníkům najít vhodnou nabídku a kontakt.": "Teach4Future is a website for an education project connecting digital skills, innovation and sustainability. It presents programmes for schools and other organisations, helping visitors find the right offering and contact details.",
+  "Navrhl jsem podobu webu ve Figmě a připravil jeho realizaci na platformě Weblantis. Pracoval jsem s typografií, ilustracemi a uspořádáním obsahu, aby se návštěvníci snadno zorientovali v programech i možnostech zapojení.": "I designed the website in Figma and prepared its implementation on the Weblantis platform. I worked with typography, illustrations and content layout to make its programmes and ways to get involved easy to explore.",
+  "Typeface je vizuální identita a web grafického studia. Základem je vlastní logo, výrazná typografie a sada barevných symbolů, které propojují jednotlivé části značky.": "Typeface is a visual identity and website for a graphic design studio. Its foundations are a custom logo, expressive typography and a set of colourful symbols connecting the brand's different elements.",
+  "Navrhl jsem logo, barvy i podobu webu a vytvořil jeho funkční front-end. Na webu identitu doplňuje pomalý pohyb symbolů a průsvitných ploch; kompozice se přizpůsobuje desktopu i mobilu.": "I designed the logo, colours and website, and built its working front end. Slow-moving symbols and translucent surfaces bring the identity to life, with compositions adapted for desktop and mobile.",
+  "Úvodní stránka Teach4Future s představením vzdělávacího projektu": "Teach4Future homepage introducing the education project",
+  "Úvod webu a představení projektu.": "Homepage and project introduction.",
+  "Zvětšit: Úvod webu a představení projektu.": "Enlarge: Homepage and project introduction.",
+  "Teach4Future: představení organizace a možnosti zapojení": "Teach4Future: organisation overview and ways to get involved",
+  "O projektu a možnosti zapojení.": "About the project and ways to get involved.",
+  "Zvětšit: O projektu a možnosti zapojení.": "Enlarge: About the project and ways to get involved.",
+  "Teach4Future: program udržitelného vzdělávání a nabídka kurzů": "Teach4Future: sustainable education programme and course offering",
+  "Vzdělávací program a nabídka kurzů.": "Education programme and course offering.",
+  "Zvětšit: Vzdělávací program a nabídka kurzů.": "Enlarge: Education programme and course offering.",
+  "Teach4Future: kontaktní formulář a představení týmu": "Teach4Future: contact form and team introduction",
+  "Kontakt a představení týmu.": "Contact and team introduction.",
+  "Zvětšit: Kontakt a představení týmu.": "Enlarge: Contact and team introduction.",
+  "Web design · 2025": "Web design · 2025",
+  "Logo · Vizuální identita · Web · Motion · 2026": "Logo · Visual identity · Web · Motion · 2026",
+  "Další projekt: Teach4Future": "Next project: Teach4Future"
 };
 
 export default english;

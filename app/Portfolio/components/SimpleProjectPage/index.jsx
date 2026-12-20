@@ -5,7 +5,7 @@ import { Localized, Text } from "../../../i18n/Text";
 import ProjectHeader from "../ProjectHeader";
 import styles from "./SimpleProjectPage.module.scss";
 
-export default function SimpleProjectPage({ project, paragraphs, images, demoUrl, sourceUrl, next }) {
+export default function SimpleProjectPage({ project, paragraphs, images = [], demoUrl, sourceUrl, next, heroVisual, children, demoLabel = "Vyzkoušet demo", meta = "UX/UI · Front-end · 2026" }) {
   const [theme, toggleTheme] = usePortfolioTheme();
   const [viewer, setViewer] = useState(null);
   const dialogRef = useRef(null);
@@ -35,17 +35,19 @@ export default function SimpleProjectPage({ project, paragraphs, images, demoUrl
       <header className={styles.intro}>
         <div className={styles.headingRow}><h1>{project}</h1>
           <div className={styles.actions}>
-            <Localized as="a" className={styles.demo} href={demoUrl} target="_blank" rel="noreferrer"><Text>Vyzkoušet demo</Text></Localized>
-            <Localized as="a" className={styles.source} href={sourceUrl} target="_blank" rel="noreferrer"><Text>Zdrojový kód</Text></Localized>
+            <Localized as="a" className={styles.demo} href={demoUrl} target="_blank" rel="noreferrer"><Text>{demoLabel}</Text></Localized>
+            {sourceUrl && <Localized as="a" className={styles.source} href={sourceUrl} target="_blank" rel="noreferrer"><Text>Zdrojový kód</Text></Localized>}
           </div>
         </div>
         <div className={styles.paragraphs}>{paragraphs.map(paragraph => <p key={paragraph}><Text>{paragraph}</Text></p>)}</div>
       </header>
-      <Localized as="section" className={styles.gallery} aria-label="Ukázky projektu">
+      {images.length > 0 && <Localized as="section" className={styles.gallery} aria-label="Ukázky projektu">
         {images[0] && screenshot(images[0], 0)}
         <div className={styles.thumbnails}>{images.slice(1).map((image, index) => screenshot(image, index + 1))}</div>
-      </Localized>
-      <footer className={styles.footer}><span>UX/UI · Front-end · 2026</span><Localized as="a" href={next.href}><Text>{next.label}</Text> ↗</Localized></footer>
+      </Localized>}
+      {heroVisual}
+      {children}
+      <footer className={styles.footer}><span><Text>{meta}</Text></span><Localized as="a" href={next.href}><Text>{next.label}</Text> ↗</Localized></footer>
     </main>
     {viewer && <Localized as="dialog" ref={dialogRef} className={styles.viewer} aria-label={viewer.caption}
       onCancel={event => { event.preventDefault(); setViewer(null); }}

@@ -1,60 +1,50 @@
-'use client'
+import SimpleProjectPage from "../components/SimpleProjectPage";
 
-import ArchiveLanguageNav from "../../i18n/ArchiveLanguageNav";
-import Heroimage from "../components/HeroimageF"
-import TechnicalsF from "../components/TechnicalsF"
-
-import Footer from '../components/Footer-project'
-import styles from './Projekt3.module.scss'
-import useArchiveScroll from "../useArchiveScroll";
-
-import { filmData } from "./content5.jsx";
-import Image from 'next/image'
-import Link from 'next/link'
-import { Localized as I18nElement } from "../../i18n/Text";
-
-const Page = () => {
-  const { heroRef, showArrow } = useArchiveScroll();
-
-  return (
-    <main className={styles.background}>
-      <h1 className="sr-only">Teach4Future</h1>
-      <ArchiveLanguageNav />
-      <div ref={heroRef}>
-        <Heroimage />
-      </div>
-      <div id="project-details">
-        <TechnicalsF
-          Tech1={filmData.Tech1}
-          Tech2={filmData.Tech2}
-                  
-
-          Link={filmData.Link}
-          Rok={filmData.Rok}
-          Zákazníci={filmData.Zákazníci}
-          Font={filmData.Font}
-         />
-      </div>
-      <div
-        style={{
-          opacity: showArrow ? 1 : 0,
-          transition: 'opacity 0.8s ease-in-out',
-        }}
-      >
-        <I18nElement as={Link} href="/Portfolio" tabIndex={showArrow ? undefined : -1} aria-hidden={!showArrow} style={{ pointerEvents: showArrow ? undefined : "none" }}>
-        <I18nElement as={Image}
-          className={styles.image}
-          src="/ArrowDB.svg"
-          alt="Zpět"
-          width={60}
-          height={60}
-        />
-        </I18nElement>
-      </div>
-      
-      <Footer />
-    </main>
-  )
+export const metadata = {
+  title: "Teach4Future — web vzdělávacího projektu | David Pešek",
+  description: "Návrh webu Teach4Future: vzdělávací programy, digitální dovednosti a udržitelnost. Ukázky projektu Davida Peška.",
 };
 
-export default Page;
+export default function Teach4FuturePage() {
+  return <SimpleProjectPage
+    project="Teach4Future"
+    demoUrl="https://www.teach4future.com/cs/"
+    demoLabel="Otevřít web"
+    meta="Web design · 2025"
+    paragraphs={[
+  "Teach4Future je web vzdělávacího projektu, který propojuje digitální dovednosti, inovace a udržitelnost. Představuje programy pro školy i další organizace a pomáhá návštěvníkům najít vhodnou nabídku a kontakt.",
+  "Navrhl jsem podobu webu ve Figmě a připravil jeho realizaci na platformě Weblantis. Pracoval jsem s typografií, ilustracemi a uspořádáním obsahu, aby se návštěvníci snadno zorientovali v programech i možnostech zapojení."
+]}
+    images={[
+  {
+    "src": "/galery/portB-1.png",
+    "width": 1313,
+    "height": 741,
+    "alt": "Úvodní stránka Teach4Future s představením vzdělávacího projektu",
+    "caption": "Úvod webu a představení projektu."
+  },
+  {
+    "src": "/galery/portB-3.png",
+    "width": 1457,
+    "height": 907,
+    "alt": "Teach4Future: představení organizace a možnosti zapojení",
+    "caption": "O projektu a možnosti zapojení."
+  },
+  {
+    "src": "/galery/portB-5.png",
+    "width": 1519,
+    "height": 905,
+    "alt": "Teach4Future: program udržitelného vzdělávání a nabídka kurzů",
+    "caption": "Vzdělávací program a nabídka kurzů."
+  },
+  {
+    "src": "/galery/portB-7.png",
+    "width": 1367,
+    "height": 899,
+    "alt": "Teach4Future: kontaktní formulář a představení týmu",
+    "caption": "Kontakt a představení týmu."
+  }
+]}
+    next={{ href: "/Portfolio/Typeface", label: "Další projekt: Typeface" }}
+  />;
+}

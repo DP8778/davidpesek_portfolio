@@ -1,7 +1,8 @@
 import TypefaceIdentity from "./TypefaceIdentity";
 import { typefaceProject } from "../typefaceProject";
 import TypefacePreview from "../components/TypefacePreview";
-import VisualProjectShell, { ProjectScreenshots } from "../components/VisualProjectShell";
+import { ProjectScreenshots } from "../components/VisualProjectShell";
+import SimpleProjectPage from "../components/SimpleProjectPage";
 
 export const metadata = {
   title: "Typeface — logo, vizuální identita a web | David Pešek",
@@ -9,11 +10,22 @@ export const metadata = {
 };
 
 export default function TypefacePage() {
-  return <VisualProjectShell project={typefaceProject} label="Vizuální identita studia" headline="Od loga k webu v pohybu." intro="Navrhl jsem logo, typografii a sadu barevných symbolů pro grafické studio. Na webu je propojuje pomalý pohyb." heroVisual={<TypefacePreview hero />}>
+  return <SimpleProjectPage
+    project={typefaceProject.title}
+    demoUrl={typefaceProject.demoUrl}
+    sourceUrl={typefaceProject.sourceUrl}
+    paragraphs={[
+  "Typeface je vizuální identita a web grafického studia. Základem je vlastní logo, výrazná typografie a sada barevných symbolů, které propojují jednotlivé části značky.",
+  "Navrhl jsem logo, barvy i podobu webu a vytvořil jeho funkční front-end. Na webu identitu doplňuje pomalý pohyb symbolů a průsvitných ploch; kompozice se přizpůsobuje desktopu i mobilu."
+]}
+    meta="Logo · Vizuální identita · Web · Motion · 2026"
+    next={{ href: "/Portfolio/Projekt-no5", label: "Další projekt: Teach4Future" }}
+    heroVisual={<TypefacePreview hero />}
+  >
     <TypefaceIdentity />
     <ProjectScreenshots title="Od kompozice k responzivnímu webu." images={[
       { src: "/typeface/2026-10/home-desktop.webp", width: 1440, height: 900, alt: "Skutečná homepage Typeface s vyváženým nadpisem a barevným pásem symbolů", caption: "Desktop: celý úvod webu včetně navigace a hero animace." },
       { src: "/typeface/2026-10/home-mobile.webp", width: 390, height: 844, alt: "Mobilní homepage Typeface s většími symboly a menší průsvitnou plochou", caption: "Mobil: upravený poměr nadpisu, symbolů a průsvitné plochy." },
     ]} />
-  </VisualProjectShell>;
+  </SimpleProjectPage>;
 }
