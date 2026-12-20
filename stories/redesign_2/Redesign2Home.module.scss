@@ -4682,6 +4682,7 @@
       align-items: center;
       justify-content: center;
       left: var(--home-hero-label-inset-x);
+      max-width: calc(100% - 2 * var(--home-hero-label-inset-x));
       min-height: var(--home-hero-label-height);
       box-sizing: border-box;
       padding: 0 var(--home-hero-label-padding-x);

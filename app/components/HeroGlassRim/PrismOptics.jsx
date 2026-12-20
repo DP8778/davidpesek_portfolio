@@ -9,11 +9,12 @@ export function prismGeometry({ width, height, radius, label, bevel = 6.4, label
   const end = Math.max(left + 1, Math.min(label.right, width - r));
   const bend = Math.min(Math.max(4, labelShoulderRadius), 24, (end - left) / 4, (depth - top) * .94);
   const start = end - 2 * bend;
-  const x1 = start + bend * 1.35, x2 = end - bend * 1.35;
-  const curve = `C ${x1} ${depth} ${x2} ${top} ${end} ${top}`;
+  // Align both handles so the lip rolls into the rim without a pinched middle.
+  const mid = start + bend;
+  const curve = `C ${mid} ${depth} ${mid} ${top} ${end} ${top}`;
   // Reflect the right shoulder about the tab centre for a matching entrance.
   const mirror = x => left + end - x;
-  const lip = `M ${left} ${top} C ${mirror(x2)} ${top} ${mirror(x1)} ${depth} ${mirror(start)} ${depth} H ${start} ${curve}`;
+  const lip = `M ${left} ${top} C ${mirror(mid)} ${top} ${mirror(mid)} ${depth} ${mirror(start)} ${depth} H ${start} ${curve}`;
   const face = lip + " Z";
   const arc = t => {
     const a = t * Math.PI / 2, nx = Math.cos(a), ny = Math.sin(a);
@@ -21,9 +22,9 @@ export function prismGeometry({ width, height, radius, label, bevel = 6.4, label
   };
   const shoulder = t => {
     const q = 1 - t;
-    const x = q**3 * start + 3*q*q*t*x1 + 3*q*t*t*x2 + t**3*end;
+    const x = q**3 * start + 3*q*t*mid + t**3*end;
     const y = (q**3 + 3*q*q*t)*depth + (3*q*t*t + t**3)*top;
-    const dx = 3*(q*q*(x1-start) + 2*q*t*(x2-x1) + t*t*(end-x2));
+    const dx = 3*bend*(q*q + t*t);
     const dy = 6*q*t*(top-depth);
     const len = Math.hypot(dx, dy) || 1;
     return [x, y, -dy/len, dx/len];

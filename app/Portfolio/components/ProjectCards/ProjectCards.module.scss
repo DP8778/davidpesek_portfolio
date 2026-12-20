@@ -159,7 +159,7 @@
 .heroProjectLink .preview { border: 0; border-radius: 0; }
 
 .galleryCaption {
-  @include type.heading(5, compact);
+  @include type.heading(5);
   display: flex;
   justify-content: space-between;
   align-items: center;

@@ -199,9 +199,9 @@
   --home-hero-tools-column-gap: 24px; /* Odstup kategorií od technologií. */
   --home-hero-tools-gap: 6px; /* Redesign 4: mezera mezi řádky technologií v hero. */
   --home-hero-label-height: 36px; /* Redesign 4: shodná výška e-mailu a lokace ve skleněném lemu. */
-  --home-hero-label-padding-x: clamp(20px, 2vw, 32px); /* Boční odsazení textu v e-mailu a lokaci. */
+  --home-hero-label-shoulder-radius: 24px; /* Zaoblení horního i spodního štítku. */
+  --home-hero-label-padding-x: calc(var(--home-hero-label-shoulder-radius) + 10px); /* Mezera mezi ohybem a textem. */
   --home-hero-label-inset-x: clamp(32px, 4vw, 52px); /* Poloha štítků od levého kraje hero. */
-  --home-hero-label-shoulder-radius: 18px; /* Zaoblení obou přechodů štítku do horní hrany (8–24px). */
   --home-section-space: var(--portfolio-space-section); /* Prostor nahoře a dole u hlavní sekce. */
   --home-selected-header-gap: clamp(22px, 3.2vw, 42px); /* Mezera pod úvodem Vybraných projektů. */
   --home-project-grid-gap: clamp(36px, 4.8vw, 68px); /* Svislá mezera mezi projekty. */
