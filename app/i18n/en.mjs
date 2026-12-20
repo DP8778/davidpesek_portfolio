@@ -676,7 +676,21 @@ const english = {
   "Zvětšit: Přehled firmy a tok tržeb.": "Enlarge: Company overview and revenue flow.",
   "Zvětšit: Vývoj tržeb a země.": "Enlarge: Revenue growth and countries.",
   "Zvětšit: Aktiva a financování.": "Enlarge: Assets and financing.",
-  "Zvětšit: Vývoj finančního dluhu.": "Enlarge: Financial debt over time."
+  "Zvětšit: Vývoj finančního dluhu.": "Enlarge: Financial debt over time.",
+  "Digital Call je pracovní prototyp pro realitní makléře. Řadí kontakty podle termínu a ukazuje, komu se věnovat právě teď. Detail spojuje poznámky, historii komunikace a další domluvenou aktivitu, aby makléř před hovorem nemusel hledat informace na více místech.": "Digital Call is a working prototype for real estate agents. It orders contacts by appointment time and shows who needs attention now. Contact details bring together notes, communication history and the next agreed activity, so agents can prepare for a call in one place.",
+  "Navrhl jsem rozhraní a vytvořil funkční front-end v Next.js. Propojil jsem výběr kontaktu, záznam výsledku hovoru a naplánování dalšího kroku. Demo používá syntetické kontakty bez skutečného volání; přínos navrženého toku zatím není ověřen s makléři.": "I designed the interface and built a working front end in Next.js. I connected contact selection, recording a call outcome and scheduling the next step. The demo uses synthetic contacts without real calls; the workflow has not yet been validated with agents.",
+  "Pracovní fronta podle termínu hovoru.": "Work queue ordered by call time.",
+  "Detail kontaktu, poznámky a historie.": "Contact details, notes and history.",
+  "Výsledek hovoru a další termín.": "Call outcome and next appointment.",
+  "Potvrzení uloženého výsledku.": "Confirmation of the recorded outcome.",
+  "Digital Call: přehled kontaktů s prošlými a dnešními termíny": "Digital Call: contacts with overdue and today's appointments",
+  "Digital Call: detail Anny Novotné s poznámkou a historií komunikace": "Digital Call: Anna Novotná’s contact details with a note and communication history",
+  "Digital Call: formulář pro záznam výsledku hovoru a naplánování další aktivity": "Digital Call: form for recording a call outcome and scheduling the next activity",
+  "Digital Call: potvrzení výsledku Nedovoláno a dalšího hovoru na 13. října v 16:00": "Digital Call: confirmation of an unanswered call and a follow-up on 13 October at 16:00",
+  "Zvětšit: Pracovní fronta podle termínu hovoru.": "Enlarge: Work queue ordered by call time.",
+  "Zvětšit: Detail kontaktu, poznámky a historie.": "Enlarge: Contact details, notes and history.",
+  "Zvětšit: Výsledek hovoru a další termín.": "Enlarge: Call outcome and next appointment.",
+  "Zvětšit: Potvrzení uloženého výsledku.": "Enlarge: Confirmation of the recorded outcome."
 };
 
 export default english;

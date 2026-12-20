@@ -1,37 +1,21 @@
 import { digitalCallProject } from "../digitalCallProject";
-import CaseStudyBrief from "../components/CaseStudyBrief";
+import SimpleProjectPage from "../components/SimpleProjectPage";
 
-const intro = [
-  "Fronta řadí práci podle termínu, protože procesní stav sám neříká, komu se ozvat právě teď.",
-  "Detail spojuje důvod kontaktu, poslední dohodu a telefon. Historie zůstává dostupná, aniž by zakrývala další krok.",
-  "Výsledek hovoru a další aktivita jsou dvě rozhodnutí v jednom pracovním toku. Pouhé otevření detailu ani změna termínu nevytváří pokus.",
-  "Jde o demo se syntetickými kontakty, bez skutečného volání. Rozpracovanou poznámku lze po přerušení obnovit; přínos navrženého toku zatím není ověřen s makléři.",
+const paragraphs = [
+  "Digital Call je pracovní prototyp pro realitní makléře. Řadí kontakty podle termínu a ukazuje, komu se věnovat právě teď. Detail spojuje poznámky, historii komunikace a další domluvenou aktivitu, aby makléř před hovorem nemusel hledat informace na více místech.",
+  "Navrhl jsem rozhraní a vytvořil funkční front-end v Next.js. Propojil jsem výběr kontaktu, záznam výsledku hovoru a naplánování dalšího kroku. Demo používá syntetické kontakty bez skutečného volání; přínos navrženého toku zatím není ověřen s makléři.",
 ];
 
-function screen(id, label, alt, caption) {
-  return {
-    id, label, alt, caption,
-    desktop: { src: `/digital-call/handoff-${id}-desktop.png`, imageWidth: 1440, imageHeight: 1000 },
-    mobile: { src: `/digital-call/handoff-${id}-mobile.png`, imageWidth: 375, imageHeight: 812 },
-  };
-}
-
-const screens = [
-  screen("queue", "Přehled hovorů", "Přehled kontaktů rozdělený na prošlé a dnešní termíny.", "Na jednom místě jsou dnešní hovory i ty, které už měly proběhnout."),
-  screen("detail", "Detail kontaktu", "Detail Anny Novotné s posledním pokusem o spojení a poznámkou, že jí vyhovuje čas po 15. hodině.", "Poslední poznámka připomene, na čem se makléř s klientem domluvil."),
-  screen("outcome", "Výsledek a další krok", "Ve formuláři je vybraný výsledek Nedovoláno a pod ním termín dalšího hovoru.", "Makléř uloží výsledek a naplánuje další zavolání."),
+const images = [
+  { src: "/digital-call/handoff-queue-desktop.png", width: 1440, height: 1000, caption: "Pracovní fronta podle termínu hovoru.", alt: "Digital Call: přehled kontaktů s prošlými a dnešními termíny" },
+  { src: "/digital-call/handoff-detail-desktop.png", width: 1440, height: 1000, caption: "Detail kontaktu, poznámky a historie.", alt: "Digital Call: detail Anny Novotné s poznámkou a historií komunikace" },
+  { src: "/digital-call/handoff-outcome-desktop.png", width: 1440, height: 1000, caption: "Výsledek hovoru a další termín.", alt: "Digital Call: formulář pro záznam výsledku hovoru a naplánování další aktivity" },
+  { src: "/digital-call/story-confirmation-desktop.png", width: 896, height: 385, caption: "Potvrzení uloženého výsledku.", alt: "Digital Call: potvrzení výsledku Nedovoláno a dalšího hovoru na 13. října v 16:00" },
 ];
 
 export default function DigitalCallCaseStudy() {
-  return <CaseStudyBrief
-    project="Digital Call"
-    eyebrow="Pracovní prototyp · 2026"
-    description="Komu se věnovat, co vědět před hovorem a jak navázat. Pracovní prototyp organizuje informace podle rozhodnutí makléře."
-    introHeadings={["Priorita a kontext", "Výsledek a pokračování"]}
-    intro={intro}
-    screens={{ light: screens, dark: screens }}
+  return <SimpleProjectPage project="Digital Call" paragraphs={paragraphs} images={images}
     demoUrl={digitalCallProject.demoUrl}
     sourceUrl="https://github.com/DP8778/digital_call_module"
-    next={{ href: "/Portfolio/Lens", label: "Pokračovat na Lens" }}
-  />;
+    next={{ href: "/Portfolio/Lens", label: "Pokračovat na Lens" }} />;
 }
