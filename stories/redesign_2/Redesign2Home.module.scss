@@ -1581,9 +1581,6 @@
 .badgeTwo { bottom: 44px; left: 4%; }
 
 .aboutMeText {
-  --about-texture-primary: rgba(17, 17, 15, 0.14);
-  --about-texture-secondary: rgba(17, 17, 15, 0.08);
-  --about-texture-opacity: 0.75;
   position: relative;
   scroll-margin-top: 110px;
   padding: clamp(72px, 7vw, 104px) clamp(24px, 5vw, 80px);
@@ -1595,13 +1592,9 @@
 .aboutMeText::before {
   position: absolute;
   inset: 0;
-  background-image:
-    radial-gradient(circle at 20% 24%, var(--about-texture-primary) 0 0.6px, transparent 0.8px),
-    radial-gradient(circle at 72% 68%, var(--about-texture-secondary) 0 0.7px, transparent 0.9px);
-  background-position: 0 0, 4px 5px;
-  background-size: 7px 7px, 9px 9px;
+  background-image: radial-gradient(circle, rgba(17, 17, 15, 0.12) 0 0.65px, transparent 0.85px);
+  background-size: 10px 10px;
   content: "";
-  opacity: var(--about-texture-opacity);
   pointer-events: none;
 }
 
@@ -2565,11 +2558,17 @@
 .profileToolsLink:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .dark .aboutMeText {
-  --about-texture-primary: rgba(17, 17, 15, 0.035);
-  --about-texture-secondary: rgba(255, 255, 255, 0.72);
-  --about-texture-opacity: 0.1;
   background: #191917;
   color: #f3f2ed;
+}
+
+.dark .aboutMeText::before {
+  background-image:
+    radial-gradient(circle at 20% 24%, rgba(17, 17, 15, 0.035) 0 0.6px, transparent 0.8px),
+    radial-gradient(circle at 72% 68%, rgba(255, 255, 255, 0.72) 0 0.7px, transparent 0.9px);
+  background-position: 0 0, 4px 5px;
+  background-size: 7px 7px, 9px 9px;
+  opacity: 0.1;
 }
 
 @media (max-width: 760px) {
