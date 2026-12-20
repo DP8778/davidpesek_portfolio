@@ -1,7 +1,6 @@
 import { digitalCallProject } from "./digitalCallProject";
 import { lensProject } from "./lensProject";
 import { typefaceProject } from "./typefaceProject";
-import { keraNaturProject } from "./keraNaturProject";
 
 // Existing captures keep their original app data and language. A second frame
 // shows a distinct step of the workflow; the previews are not live embeds.
@@ -32,9 +31,14 @@ export const selectedProjects = [
     preview: { typeface: true },
   },
   {
-    ...keraNaturProject,
-    id: "kera-natur",
-    galleryTitle: "Kera Natur",
+    id: "teach4future",
+    title: "Teach4Future",
+    galleryTitle: "Teach4Future",
+    year: "2025",
+    role: "Web design · Visual design",
+    description: "Web vzdělávacího projektu. Programy pro školy, digitální dovednosti a udržitelnost s přehlednou cestou k nabídce a kontaktu.",
+    image: "/galery/portB-1.png",
+    href: "/Portfolio/Projekt-no5",
     kind: "Komerční web",
   },
 ];

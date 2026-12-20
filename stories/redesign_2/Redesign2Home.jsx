@@ -552,7 +552,7 @@ export function RedesignStickyPortfolio({ featured = false, hasToolsSection = fa
 
 function ArchiveTeasers({ standalone = false }) {
   const archiveProjects = [
-    { title: "Teach4Future", image: "/galery/portB-1.png", href: "/Portfolio/Projekt-no5" },
+    { title: "Kera Natur", image: "/kera-natur/2026-10/home-desktop.webp", href: "/Portfolio/Kera-Natur" },
     { title: "IntertazPlus", image: "/galery/port-1.png", href: "/Portfolio/Projekt-no6" },
     { title: "Malířství Růžička", image: "/galery/malir1.png", href: "/Portfolio/Projekt-no2" },
     { title: "Zámečnictví Dalešický", image: "/galery/zamek1.png", href: "/Portfolio/Projekt-no3" },

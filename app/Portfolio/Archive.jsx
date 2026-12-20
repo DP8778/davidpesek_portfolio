@@ -5,7 +5,7 @@ import { ProjectGrid } from "./components/ProjectCards";
 import styles from "./Archive.module.scss";
 import { Text as I18nText, Localized as I18nElement } from "../i18n/Text";
 
-const older = [["Teach4Future", "Projekt-no5"], ["IntertazPlus.cz", "Projekt-no6"], ["BBB Krby", "Projekt-no7"], ["Dear Diary · školní projekt", "Projekt-no4"], ["Ilustrace a grafický design", "Projekt-no1"], ["Malířství Růžička", "Projekt-no2"], ["Zámečnictví Dalešický", "Projekt-no3"]];
+const older = [["Kera Natur", "Kera-Natur"], ["IntertazPlus.cz", "Projekt-no6"], ["BBB Krby", "Projekt-no7"], ["Dear Diary · školní projekt", "Projekt-no4"], ["Ilustrace a grafický design", "Projekt-no1"], ["Malířství Růžička", "Projekt-no2"], ["Zámečnictví Dalešický", "Projekt-no3"]];
 
 export default function Archive() {
   const [theme, toggleTheme] = usePortfolioTheme();

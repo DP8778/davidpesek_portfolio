@@ -529,7 +529,7 @@ const english = {
   "Životopis ↗": "CV (Czech PDF) ↗",
   "david.pesek.prg@gmail.com": "david.pesek.prg@gmail.com",
   "Projekty a archiv | David Pešek": "Projects and archive | David Pešek",
-  "Digital Call, Lens, Typeface a Kera Natur: produktový design, vlastní vizuální identita a komerční weby Davida Peška. Archiv dalších realizací.": "Digital Call, Lens, Typeface and Kera Natur: product design, visual identity and client websites by David Pešek. An archive of earlier work.",
+  "Digital Call, Lens, Typeface a Teach4Future: produktový design, vlastní vizuální identita a komerční weby Davida Peška. Archiv dalších realizací.": "Digital Call, Lens, Typeface and Teach4Future: product design, visual identity and client websites by David Pešek. An archive of earlier work.",
   "Kontakt | David Pešek": "Contact | David Pešek",
   "Kontakt na Davida Peška pro spolupráci v UX/UI designu a front-endu.": "Contact David Pešek about UX/UI design and front-end work.",
   "David Pešek": "David Pešek",
@@ -696,7 +696,8 @@ const english = {
   "Digital Call: kanban s kontakty rozdělenými podle procesního stavu": "Digital Call: kanban showing contacts by workflow status",
   "Digital Call: nové kontakty s vyhledáváním a filtry nemovitostí": "Digital Call: new contacts with search and property filters",
   "Zvětšit: Proces a rozpracované kontakty.": "Enlarge: Workflow and contacts in progress.",
-  "Zvětšit: Zásobník nových kontaktů.": "Enlarge: New contact inbox."
+  "Zvětšit: Zásobník nových kontaktů.": "Enlarge: New contact inbox.",
+  "Web vzdělávacího projektu. Programy pro školy, digitální dovednosti a udržitelnost s přehlednou cestou k nabídce a kontaktu.": "A website for an education project. School programmes, digital skills and sustainability, with a clear path to its services and contact details."
 };
 
 export default english;

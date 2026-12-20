@@ -4709,7 +4709,12 @@
       justify-self: start;
       bottom: -4px;
       margin: 0;
+      // Centre the text in the visible face above the lower glass bevel.
+      padding-bottom: calc(var(--hero-prism-edge-width) * .96);
+      text-align: center;
       transform: translateX(-4px); // Compensate for the panel's inner padding, like the top tab.
+
+      .status { justify-content: center; line-height: 1; }
     }
   }
 
