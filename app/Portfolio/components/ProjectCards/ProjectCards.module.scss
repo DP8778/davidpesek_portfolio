@@ -160,6 +160,7 @@
 
 .galleryCaption {
   @include type.heading(5);
+  font-size: calc(var(--type-h5) + 2px);
   display: flex;
   justify-content: space-between;
   align-items: center;
