@@ -27,12 +27,14 @@
 .thumbnails .imageButton img { max-height: 100%; object-fit: contain; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-top: 48px; color: var(--text-soft); font-size: 13px; }
 .footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.viewer { width: min(calc(100% - 32px), 1600px); max-width: 1600px; max-height: calc(100svh - 32px); padding: 0; border: 1px solid var(--line); background: var(--bg); color: var(--text); overflow: auto; }
+.viewer { width: min(calc(100% - 32px), 1600px); max-width: 1600px; height: calc(100svh - 32px); max-height: calc(100svh - 32px); padding: 0; border: 1px solid var(--line); background: var(--bg); color: var(--text); overflow: hidden; }
+.viewer[open] { display: flex; flex-direction: column; }
 .viewer::backdrop { background: #000c; }
-.viewer header { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px 20px; background: var(--bg); }
+.viewer header { flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px 20px; background: var(--bg); }
 .viewer header p { margin: 0; font-size: 14px; }
 .viewer button { flex-shrink: 0; padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: 5px; background: var(--surface); cursor: pointer; }
-.viewer > img { display: block; width: 100%; height: auto; }
+.viewerImage { display: flex; flex: 1; align-items: center; justify-content: center; min-height: 0; padding: 12px; }
+.viewerImage img { display: block; width: 100%; height: 100%; object-fit: contain; }
 @media (max-width: 760px) {
   .content { width: calc(100% - 32px); padding-top: 32px; }
   .headingRow { align-items: flex-start; flex-direction: column; gap: 24px; margin-bottom: 38px; }

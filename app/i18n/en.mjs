@@ -690,7 +690,13 @@ const english = {
   "Zvětšit: Pracovní fronta podle termínu hovoru.": "Enlarge: Work queue ordered by call time.",
   "Zvětšit: Detail kontaktu, poznámky a historie.": "Enlarge: Contact details, notes and history.",
   "Zvětšit: Výsledek hovoru a další termín.": "Enlarge: Call outcome and next appointment.",
-  "Zvětšit: Potvrzení uloženého výsledku.": "Enlarge: Confirmation of the recorded outcome."
+  "Zvětšit: Potvrzení uloženého výsledku.": "Enlarge: Confirmation of the recorded outcome.",
+  "Proces a rozpracované kontakty.": "Workflow and contacts in progress.",
+  "Zásobník nových kontaktů.": "New contact inbox.",
+  "Digital Call: kanban s kontakty rozdělenými podle procesního stavu": "Digital Call: kanban showing contacts by workflow status",
+  "Digital Call: nové kontakty s vyhledáváním a filtry nemovitostí": "Digital Call: new contacts with search and property filters",
+  "Zvětšit: Proces a rozpracované kontakty.": "Enlarge: Workflow and contacts in progress.",
+  "Zvětšit: Zásobník nových kontaktů.": "Enlarge: New contact inbox."
 };
 
 export default english;

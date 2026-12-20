@@ -51,7 +51,7 @@ export default function SimpleProjectPage({ project, paragraphs, images, demoUrl
       onCancel={event => { event.preventDefault(); setViewer(null); }}
       onClick={event => { if (event.target === event.currentTarget) { const rect = event.currentTarget.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) setViewer(null); } }}>
       <header><p><Text>{viewer.caption}</Text></p><button autoFocus type="button" onClick={() => setViewer(null)}><Text>Zavřít ×</Text></button></header>
-      <Localized as="img" src={viewer.src} alt={viewer.alt} width={viewer.width} height={viewer.height} />
+      <div className={styles.viewerImage}><Localized as="img" src={viewer.src} alt={viewer.alt} width={viewer.width} height={viewer.height} /></div>
     </Localized>}
   </div>;
 }

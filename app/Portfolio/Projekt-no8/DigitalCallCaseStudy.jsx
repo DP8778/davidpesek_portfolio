@@ -7,10 +7,10 @@ const paragraphs = [
 ];
 
 const images = [
-  { src: "/digital-call/handoff-queue-desktop.png", width: 1440, height: 1000, caption: "Pracovní fronta podle termínu hovoru.", alt: "Digital Call: přehled kontaktů s prošlými a dnešními termíny" },
-  { src: "/digital-call/handoff-detail-desktop.png", width: 1440, height: 1000, caption: "Detail kontaktu, poznámky a historie.", alt: "Digital Call: detail Anny Novotné s poznámkou a historií komunikace" },
-  { src: "/digital-call/handoff-outcome-desktop.png", width: 1440, height: 1000, caption: "Výsledek hovoru a další termín.", alt: "Digital Call: formulář pro záznam výsledku hovoru a naplánování další aktivity" },
-  { src: "/digital-call/story-confirmation-desktop.png", width: 896, height: 385, caption: "Potvrzení uloženého výsledku.", alt: "Digital Call: potvrzení výsledku Nedovoláno a dalšího hovoru na 13. října v 16:00" },
+  { src: "/digital-call/2026-12/queue.webp", width: 1440, height: 1000, caption: "Pracovní fronta podle termínu hovoru.", alt: "Digital Call: přehled kontaktů s prošlými a dnešními termíny" },
+  { src: "/digital-call/2026-12/detail.webp", width: 1440, height: 1000, caption: "Detail kontaktu, poznámky a historie.", alt: "Digital Call: detail Anny Novotné s poznámkou a historií komunikace" },
+  { src: "/digital-call/2026-12/process.webp", width: 1440, height: 1000, caption: "Proces a rozpracované kontakty.", alt: "Digital Call: kanban s kontakty rozdělenými podle procesního stavu" },
+  { src: "/digital-call/2026-12/new-contacts.webp", width: 1440, height: 1000, caption: "Zásobník nových kontaktů.", alt: "Digital Call: nové kontakty s vyhledáváním a filtry nemovitostí" },
 ];
 
 export default function DigitalCallCaseStudy() {
