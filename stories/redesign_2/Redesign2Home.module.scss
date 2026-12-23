@@ -3576,25 +3576,9 @@
   overflow: hidden;
   border-radius: var(--radius-lg);
   color: #f2f1ed;
-  background: #121213;
+  background: #000;
   box-shadow: var(--shadow);
   isolation: isolate;
-}
-
-.contactGlow {
-  position: absolute;
-  z-index: -1;
-  right: -12%;
-  bottom: -44%;
-  width: 75%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 35%, rgba(255, 223, 99, 0.9), transparent 27%),
-    radial-gradient(circle at 62% 30%, rgba(94, 123, 255, 0.78), transparent 32%),
-    radial-gradient(circle at 48% 68%, rgba(255, 74, 80, 0.76), transparent 35%);
-  filter: blur(45px);
-  opacity: 0.8;
 }
 
 .contactTop {

@@ -751,7 +751,6 @@ export function RedesignAbout() {
 export function RedesignContact() {
   return (
     <footer className={styles.contactSection} id="contact">
-      <div className={styles.contactGlow} />
       <div className={styles.contactTop}>
         <span className={styles.status}><i /><I18nText> Hledám novou pracovní příležitost</I18nText></span>
         <span><I18nText>Pardubice / Praha</I18nText></span>
