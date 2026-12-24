@@ -3,7 +3,7 @@ import SimpleProjectPage from "../components/SimpleProjectPage";
 import { lensProfiles } from "../lensProject";
 
 const paragraphs = [
-  "V Lens jsem navrhl dva interaktivní profily firem. U Rohlíku můžeš sledovat, proč i při růstu tržeb skončil ve ztrátě. U Avastu uvidíš, jak firma vydělávala na předplatném před spojením s NortonLifeLock.",
+  "V Lens jsem zpracoval hospodaření dvou firem. Profil Rohlíku vysvětluje, proč firma i přes růst tržeb skončila ve ztrátě. Profil Avastu ukazuje, jak fungoval jeho model předplatného před spojením se společností NortonLifeLock.",
   "Navrhl jsem rozhraní a vytvořil funkční front-end v Next.js. Soustředil jsem se na čitelné grafy a návaznost informací, aby uživatel u jednotlivých údajů našel potřebný kontext i jejich zdroj.",
 ];
 const images = [

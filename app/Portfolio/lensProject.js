@@ -7,7 +7,7 @@ export const lensProject = {
   title: "Lens",
   role: "Product design · Data visualization",
   question: "Od výkazů k pochopení firmy",
-  description: "Ve dvou firemních profilech můžeš sledovat, odkud plynou tržby, co zbývá po odečtení nákladů a z jakého výkazu čísla pocházejí.",
+  description: "Interaktivní profily Rohlíku a Avastu ukazují, odkud firmám plynou tržby a jaké mají náklady. Grafy doplňují odkazy na původní finanční výkazy.",
   profiles: lensProfiles,
   evidence: ["Hospodaření", "Tržby", "Konkurence"],
   image: "/lens/rohlik-poster.webp",
