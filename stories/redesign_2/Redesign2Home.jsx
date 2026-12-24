@@ -607,7 +607,7 @@ export function RedesignAboutMeText() {
       <div className={styles.aboutMeTextInner}>
         <p className={styles.aboutMeTextLabel}><I18nText>O mně</I18nText></p>
         <div className={styles.aboutMeTextContent}>
-          <h2 id="about-me-text-heading"><I18nText>Baví mě hledat řád ve složitých věcech.</I18nText></h2>
+          <h2 id="about-me-text-heading"><I18nText>O mně</I18nText></h2>
           <div className={styles.aboutMeIntro}>
             <p><I18nText>Zajímají mě digitální nástroje, ve kterých se potkává hodně informací, mnoho možných kroků a nejistota. Hledám pro ně strukturu, která člověku pomůže pochopit souvislosti, porovnat možnosti a rozhodnout se.</I18nText></p>
             <p><I18nText>Přemýšlím v návrhu i v kódu. Ve funkčních prototypech zkouším celé pracovní postupy, chybové stavy i návrat k rozdělané práci. Propojení UX/UI a front-endu mi umožňuje rozvíjet návrh přímo při jeho používání.</I18nText></p>
