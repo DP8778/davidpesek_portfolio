@@ -605,7 +605,6 @@ export function RedesignAboutMeText() {
   return (
     <section className={styles.aboutMeText} id="about" aria-labelledby="about-me-text-heading">
       <div className={styles.aboutMeTextInner}>
-        <p className={styles.aboutMeTextLabel}><I18nText>O mně</I18nText></p>
         <div className={styles.aboutMeTextContent}>
           <h2 id="about-me-text-heading"><I18nText>O mně</I18nText></h2>
           <div className={styles.aboutMeIntro}>

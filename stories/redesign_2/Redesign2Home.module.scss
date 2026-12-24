@@ -1607,16 +1607,8 @@
   margin: 0 auto;
 }
 
-.aboutMeTextLabel {
-  margin: 0;
-  font-size: var(--type-meta);
-  font-weight: var(--weight-label);
-  line-height: 1.4;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-
 .aboutMeTextContent {
+  grid-column: 2;
   max-width: 1040px;
 }
 
@@ -2583,6 +2575,10 @@
 
   .aboutMeTextInner {
     gap: 34px;
+  }
+
+  .aboutMeTextContent {
+    grid-column: 1;
   }
 
   .aboutTechnologyGroups {
