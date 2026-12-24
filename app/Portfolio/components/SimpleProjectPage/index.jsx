@@ -5,7 +5,7 @@ import { Localized, Text } from "../../../i18n/Text";
 import ProjectHeader from "../ProjectHeader";
 import styles from "./SimpleProjectPage.module.scss";
 
-export default function SimpleProjectPage({ project, paragraphs, images = [], demoUrl, sourceUrl, next, heroVisual, children, demoLabel = "Vyzkoušet demo", meta = "UX/UI · Front-end · 2026" }) {
+export default function SimpleProjectPage({ project, paragraphs, images = [], demoUrl, profiles, sourceUrl, next, heroVisual, children, demoLabel = "Vyzkoušet demo", meta = "UX/UI · Front-end · 2026" }) {
   const [theme, toggleTheme] = usePortfolioTheme();
   const [viewer, setViewer] = useState(null);
   const dialogRef = useRef(null);
@@ -34,8 +34,8 @@ export default function SimpleProjectPage({ project, paragraphs, images = [], de
     <main id="project-content" className={styles.content}>
       <header className={styles.intro}>
         <div className={styles.headingRow}><h1>{project}</h1>
-          <div className={styles.actions}>
-            <Localized as="a" className={styles.demo} href={demoUrl} target="_blank" rel="noreferrer"><Text>{demoLabel}</Text></Localized>
+          <div className={profiles ? styles.profileActions : styles.actions}>
+            {profiles ? profiles.map(({ label, href }) => <Localized key={href} as="a" className={styles.source} href={href} target="_blank" rel="noreferrer"><Text>{label}</Text> <span aria-hidden="true">↗</span></Localized>) : <Localized as="a" className={styles.demo} href={demoUrl} target="_blank" rel="noreferrer"><Text>{demoLabel}</Text></Localized>}
             {sourceUrl && <Localized as="a" className={styles.source} href={sourceUrl} target="_blank" rel="noreferrer"><Text>Zdrojový kód</Text></Localized>}
           </div>
         </div>

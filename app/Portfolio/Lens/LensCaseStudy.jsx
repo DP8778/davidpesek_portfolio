@@ -1,7 +1,9 @@
 import SimpleProjectPage from "../components/SimpleProjectPage";
 
+import { lensProfiles } from "../lensProject";
+
 const paragraphs = [
-  "Lens je aplikace pro procházení finančních dat firem. Spojuje tržby, náklady, dluh a vlastnictví v jednom rozhraní, ve kterém se dá přejít od celkového pohledu až ke konkrétnímu číslu.",
+  "V Lens jsem navrhl dva interaktivní profily firem. U Rohlíku můžeš sledovat, proč i při růstu tržeb skončil ve ztrátě. U Avastu uvidíš, jak firma vydělávala na předplatném před spojením s NortonLifeLock.",
   "Navrhl jsem rozhraní a vytvořil funkční front-end v Next.js. Soustředil jsem se na čitelné grafy a návaznost informací, aby uživatel u jednotlivých údajů našel potřebný kontext i jejich zdroj.",
 ];
 const images = [
@@ -12,7 +14,7 @@ const images = [
 ];
 export default function LensCaseStudy() {
   return <SimpleProjectPage project="Lens" paragraphs={paragraphs} images={images}
-    demoUrl="https://p-2-lens.vercel.app/"
+    profiles={lensProfiles}
     sourceUrl="https://github.com/DP8778/P-2_Lens"
     next={{ href: "/Portfolio/Typeface", label: "Další projekt: Typeface" }} />;
 }

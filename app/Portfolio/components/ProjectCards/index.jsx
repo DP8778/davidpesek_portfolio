@@ -55,6 +55,9 @@ export function ProjectGrid({ theme, headingLevel = 3 }) {
           <span className={styles.arrow}><Arrow /></span>
         </div>
       </Localized>
+      {project.profiles && <div className={styles.profileLinks}>
+        {project.profiles.map(({ href, label }) => <Localized key={href} as="a" href={href} target="_blank" rel="noreferrer"><Text>{label}</Text> <span aria-hidden="true">↗</span></Localized>)}
+      </div>}
     </article>)}
   </div>;
 }

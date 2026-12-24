@@ -1,5 +1,11 @@
 // English portfolio copy. Keys are the Czech source text, normalised to NFC and single spaces.
 const english = {
+  "Prozkoumat Rohlík": "Explore Rohlík",
+  "Prozkoumat Avast": "Explore Avast",
+  "Lens · Rohlík a Avast": "Lens · Rohlík and Avast",
+  "Interaktivní finanční profily": "Interactive financial profiles",
+  "Ve dvou firemních profilech můžeš sledovat, odkud plynou tržby, co zbývá po odečtení nákladů a z jakého výkazu čísla pocházejí.": "Explore two company profiles to see where revenue comes from, what remains after costs, and which financial statement each figure comes from.",
+  "V Lens jsem navrhl dva interaktivní profily firem. U Rohlíku můžeš sledovat, proč i při růstu tržeb skončil ve ztrátě. U Avastu uvidíš, jak firma vydělávala na předplatném před spojením s NortonLifeLock.": "I designed two interactive company profiles in Lens. Explore why Rohlík posted a loss despite growing revenue, or see how Avast earned money from subscriptions before its merger with NortonLifeLock.",
   "Pokračovat na další část projektu": "Continue to the next part of the project",
   "Načítání stránky": "Loading page",
   "Pracovní prototyp · 2026": "Working prototype · 2026",

@@ -15,8 +15,8 @@ export const selectedProjects = [
   {
     ...lensProject,
     id: "lens",
-    galleryTitle: "Lens case study",
-    kind: "Produktová studie",
+    galleryTitle: "Lens · Rohlík a Avast",
+    kind: "Interaktivní finanční profily",
     preview: {
       video: "/lens/rohlik-scroll.mp4?v=20261220-60fps",
       poster: "/lens/rohlik-poster.webp",
